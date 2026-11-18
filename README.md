@@ -2,9 +2,9 @@
 
 此 repository 僅用作《善恩佛經》Android APK 公開下載，不包含 App source。
 
-目前正式側載版本：**v1.4.1 / code78**，package `com.jingge.app`。
+目前正式側載版本：**v1.4.1 / code79**，package `com.jingge.app`。
 
-發布日期：2026-11-08。
+發布日期：2026-11-19。
 
 正式 Google Play 用戶建議優先透過 Google Play 安裝及更新。
 
@@ -28,8 +28,8 @@ https://github.com/kctst/BuddhistScriptures/releases/latest/download/BuddhistScr
 
 兩邊 SHA-256 必須一致。下載頁及 App 內 QR Code 網址不用更改。
 
-## code78 驗證
+## code79 驗證
 
-APK 65,138,729 bytes，SHA-256 `F4FDAD47808E20552EB09F8DACBBA49599CFB930202CD0BD34FECCA91F310F17`。applicationId `com.jingge.app`／1.4.1／78，既有正式upload signer，apksigner v2/v3及zipalign PASS。
+APK 65,139,097 bytes，SHA-256 `4BB63220C0A6A592649B2F4CDB2DE12AB6456D48EDFAA646F76E0B5390337324`。applicationId `com.jingge.app`／1.4.1／79，既有正式upload signer，apksigner v2/v3及zipalign PASS。
 
-AAB只供Google Play，不作側載下載。sideload remote policy 已升為 78/0（Owner 2026-10-08 永久規則：每次 GitHub 側載發版同次升 policy，令舊版側載用戶收到更新提示）；Play51/0、Huawei22/0 維持不變，各商店渠道由Owner確認實際可下載後才逐個提高；所有 minimum 仍為 0。
+AAB只供Google Play，不作側載下載。sideload remote policy 已升為 79/0（Owner 2026-10-08 永久規則：每次 GitHub 側載發版同次升 policy，令舊版側載用戶收到更新提示）；Play78/0、Huawei22/0 維持不變，各商店渠道由Owner確認實際可下載後才逐個提高；所有 minimum 仍為 0。
