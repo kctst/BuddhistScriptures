@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "packageName": "com.jingge.app",
-  "updatedAt": "2026-11-18T17:26:00.000Z",
+  "updatedAt": "2026-12-24T18:25:28.000Z",
   "channels": {
     "googlePlay": {
       "latestVersionCode": 78,
@@ -12,7 +12,7 @@
       "minimumSupportedVersionCode": 0
     },
     "sideload": {
-      "latestVersionCode": 79,
+      "latestVersionCode": 86,
       "minimumSupportedVersionCode": 0
     }
   }
